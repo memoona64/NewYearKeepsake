@@ -1,0 +1,16 @@
+[package]
+name = "hello-2027-corkboard"
+version = "0.1.0"
+description = "A little New Year corkboard widget"
+authors = ["you"]
+edition = "2021"
+
+[lib]
+name = "hello_2027_corkboard_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./styles.css" />
+    <title>Hello, 2027 Corkboard</title>
+  </head>
+  <body>
+    <main class="widget" aria-label="Hello, 2027 corkboard">
+      <div class="hanging" aria-hidden="true">
+        <span class="nail"></span>
+        <svg class="twine-svg" viewBox="0 0 360 72" preserveAspectRatio="none">
+          <path class="twine-base" d="M180 9 C143 10 75 24 17 37 M180 9 C217 10 285 24 343 37" />
+          <path class="twine-braid" d="M180 9 C143 10 75 24 17 37 M180 9 C217 10 285 24 343 37" />
+        </svg>
+      </div>
+      <section class="frame">
+        <div class="frame-top drag-strip" data-tauri-drag-region aria-hidden="true">
+          <span class="bracket bracket-left"></span>
+          <span class="bracket bracket-right"></span>
+        </div>
+        <div class="board">
+          <div class="board-grain" aria-hidden="true"></div>
+          <div class="board-content">
+            <header class="board-heading">
+              <span class="eyebrow">A little room for what matters</span>
+              <span class="year-stamp">✳ &nbsp; 2027 &nbsp; ✳</span>
+            </header>
+            <div id="screen" class="screen" aria-live="polite"></div>
+          </div>
+        </div>
+        <div class="frame-bottom drag-strip" data-tauri-drag-region aria-hidden="true">
+          <span class="bracket bracket-left"></span>
+          <span class="bracket bracket-right"></span>
+        </div>
+        <div class="frame-side frame-side-left" data-tauri-drag-region aria-hidden="true"></div>
+        <div class="frame-side frame-side-right" data-tauri-drag-region aria-hidden="true"></div>
+      </section>
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    </main>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
