@@ -1,4 +1,4 @@
-# First Ribbon 2027
+# New Year Keepsake
 
 A lightweight, frameless **360×620** desktop widget designed as a New Year gift. It pins a warm scrapbook corkboard—complete with hanging twine, a wooden frame, brass corners, polaroids, and paper notes—directly onto your desktop using **Tauri** and vanilla web technologies.
 
