@@ -28,12 +28,16 @@ A lightweight, frameless **360×620** desktop widget designed as a New Year gift
 
 
 
-<img width="1177" height="718" alt="image" src="https://github.com/user-attachments/assets/dad7c5bb-b059-4779-8856-354fc4df02cb" />
+<img width="1234" height="704" alt="image" src="https://github.com/user-attachments/assets/3c729926-4b51-433a-942a-ee61ed427371" />
 
 
 
-<img width="352" height="603" alt="image" src="https://github.com/user-attachments/assets/0f7a4bb4-5d53-4447-bf86-b497460d0a8b" />
-<img width="354" height="607" alt="image" src="https://github.com/user-attachments/assets/864ad230-7dcf-4409-bc50-2d2cf45f2b06" />
-<img width="377" height="619" alt="image" src="https://github.com/user-attachments/assets/baa73e78-6479-44ee-8b29-bff873dad799" />
-<img width="376" height="632" alt="image" src="https://github.com/user-attachments/assets/1945c46f-ecbf-40ff-88fb-3845be7e23a0" />
+<img width="379" height="613" alt="image" src="https://github.com/user-attachments/assets/7bed5386-e80d-4c02-a718-c62bfdbac518" />
+
+<img width="362" height="617" alt="image" src="https://github.com/user-attachments/assets/ed2ef211-f084-41f3-acf9-9167798c86c8" />
+
+<img width="396" height="646" alt="image" src="https://github.com/user-attachments/assets/ec45259a-135a-450f-8def-4c41fd7e1756" />
+
+<img width="342" height="602" alt="image" src="https://github.com/user-attachments/assets/aa2bd01c-be22-42b2-8079-c120b9c0ba37" />
+
 
