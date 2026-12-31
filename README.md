@@ -26,3 +26,14 @@ A lightweight, frameless **360×620** desktop widget designed as a New Year gift
 * **Storage:** `localStorage` (plus optional local JSON export/import if you add it)
 * **Visuals:** CSS/SVG textures and layered shadows to keep memory usage low
 
+
+
+<img width="1177" height="718" alt="image" src="https://github.com/user-attachments/assets/dad7c5bb-b059-4779-8856-354fc4df02cb" />
+
+
+
+<img width="352" height="603" alt="image" src="https://github.com/user-attachments/assets/0f7a4bb4-5d53-4447-bf86-b497460d0a8b" />
+<img width="354" height="607" alt="image" src="https://github.com/user-attachments/assets/864ad230-7dcf-4409-bc50-2d2cf45f2b06" />
+<img width="377" height="619" alt="image" src="https://github.com/user-attachments/assets/baa73e78-6479-44ee-8b29-bff873dad799" />
+<img width="376" height="632" alt="image" src="https://github.com/user-attachments/assets/1945c46f-ecbf-40ff-88fb-3845be7e23a0" />
+
